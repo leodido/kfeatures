@@ -31,8 +31,8 @@ import (
 // Default pins. Bumped by the scheduled refresh workflow when upstream
 // changes; do not edit by hand.
 const (
-	defaultBCCCommit    = "83845a0e06e515aa5d1ad5bba8801b0964c86cc6"
-	defaultKernelCommit = "36808d5e983985bbda87e01059cccc071fe3ec8d"
+	defaultBCCCommit    = "33b9e1f74cf91d4026e59dae9e37305be40bc7f5"
+	defaultKernelCommit = "13781efe819fdb9a5f5b786f7711214566dde6f0"
 )
 
 // main is the CLI entrypoint. Network-bound; not exercised by unit tests.
